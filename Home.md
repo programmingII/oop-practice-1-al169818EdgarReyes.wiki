@@ -12,6 +12,15 @@ Object wrappers are object-oriented code that includes other code inside. For ex
 
 (Weisfeld., 2009)
 
+### Object Data  
+ 
+The data stored within an object represents the state of the object. In OO programming terminology, this data is called atributes.
+
+(Weisfeld., 2009)
+
+### Object Behaviors  
+ 
+The behavior of an object is what the object can do. In procedural languages the behavior is defined by procedures,functions,and subroutines. In OO programming terminology these behaviors are contained in methods,and you invoke a method by sending a message to it
 
 ### Methods 
 
@@ -35,4 +44,5 @@ Data Hiding In OO terminology, data is referred to as attributes, and behaviors 
 
 (Weisfeld., 2009)
 
+### 
 
