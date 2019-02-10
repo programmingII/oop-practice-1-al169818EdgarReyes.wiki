@@ -1,0 +1,38 @@
+Welcome to the Edgar Reyes' wiki!
+
+### Object
+
+An object is a software bundle of related state and behavior. Software objects are often used to model the real-world objects that you find in everyday life.  An object stores its state in fields (variables in some programming languages) and exposes its behavior through methods. 
+
+**Source:** https://docs.oracle.com/javase/tutorial/java/concepts/index.html
+
+### Object Wrappers
+
+Object wrappers are object-oriented code that includes other code inside. For example, you can take a structured module and wrap it inside an object to make it look like an object. You can also use object wrappers to wrap functionality such as security features, non-portable hardware features, and so on.
+
+(Weisfeld., 2009)
+
+
+### Methods 
+
+Methods are functions that operate on an object's internal state and serve as the primary mechanism for object-to-object communication.
+
+**Source:** https://docs.oracle.com/javase/tutorial/java/concepts/object.html
+
+### Class
+
+A class is a blueprint or prototype from which objects are created.
+
+**Source:** https://docs.oracle.com/javase/tutorial/java/concepts/index.html
+
+### .Net Framework
+
+The .Net framework is a software development platform developed by Microsoft. The framework was meant to create applications, which would run on the Windows Platform. The first version of the .Net framework was released in the year 2002. 
+
+### Data Hiding
+
+Data Hiding In OO terminology, data is referred to as attributes, and behaviors are referred to as methods. Restricting access to certain attributes and/or methods is called data hiding.
+
+(Weisfeld., 2009)
+
+
