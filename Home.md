@@ -44,5 +44,16 @@ Data Hiding In OO terminology, data is referred to as attributes, and behaviors 
 
 (Weisfeld., 2009)
 
-### 
+###Character Sets
+
+A character set is a set of textual and graphic symbols, each of which is mapped to a set of nonnegative integers.
+
+https://docs.oracle.com/javaee/6/tutorial/doc/bnayb.html
+
+###Character Encoding
+
+A character encoding maps a character set to units of a specific width and defines byte serialization and ordering rules. Many character sets have more than one encoding. For example, Java programs can represent Japanese character sets using the EUC-JP or Shift-JIS encodings, among others. Each encoding has rules for representing and serializing a character set.
+
+https://docs.oracle.com/javaee/6/tutorial/doc/bnayb.html
+
 
