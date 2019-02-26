@@ -44,16 +44,25 @@ Data Hiding In OO terminology, data is referred to as attributes, and behaviors 
 
 (Weisfeld., 2009)
 
-###Character Sets
+### Character Sets
 
 A character set is a set of textual and graphic symbols, each of which is mapped to a set of nonnegative integers.
 
 https://docs.oracle.com/javaee/6/tutorial/doc/bnayb.html
 
-###Character Encoding
+### Character Encoding
 
 A character encoding maps a character set to units of a specific width and defines byte serialization and ordering rules. Many character sets have more than one encoding. For example, Java programs can represent Japanese character sets using the EUC-JP or Shift-JIS encodings, among others. Each encoding has rules for representing and serializing a character set.
 
 https://docs.oracle.com/javaee/6/tutorial/doc/bnayb.html
+
+### The Map Interface
+
+A Map is an object that maps keys to values. A map cannot contain duplicate keys: Each key can map to at most one value. It models the mathematical function abstraction. The Map interface includes methods for basic operations (such as put, get, remove, containsKey, containsValue, size, and empty), bulk operations (such as putAll and clear), and collection views (such as keySet, entrySet, and values). 
+
+
+### Sorted Map
+
+A SortedMap is a Map that maintains its entries in ascending order, sorted according to the keys' natural ordering
 
 
